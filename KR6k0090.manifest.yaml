@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6k0090/v1
+canonical_location: https://kanripo.org/bkk/KR6k0090/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梵網經菩薩戒本私記
+  identifiers:
+    alt_id:
+    - X38n0683
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X38/X38n0683.xml
+    old_id: X38n0683
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0090_000.yaml, hash: 'sha256:e7704142ae246e18082905fecd6a0fb5f8853f1317333e62e911287be2450ac7'}
+  - {seq: 1, filename: KR6k0090_001.yaml, hash: 'sha256:aced89f0d77d224e6bb1b158672849225ec7fd3d95b63278930f717881a46478'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0090_001.markers.yaml, hash: 'sha256:9193050b91350acc9356a9e6d5779e3bc4b402be45567ba1222b1ae0139da552'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0090_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 18683
+  label: 梵網經菩薩戒本私記卷上
+  type: juan
+  level: 1
+hash: sha256:78f6231cb9e115893412a62699fe77fa7847ef1fd85cf3156490602b4109db0b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
