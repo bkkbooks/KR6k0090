@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0090_000.yaml, hash: 'sha256:e7704142ae246e18082905fecd6a0fb5f8853f1317333e62e911287be2450ac7'}
-  - {seq: 1, filename: KR6k0090_001.yaml, hash: 'sha256:aced89f0d77d224e6bb1b158672849225ec7fd3d95b63278930f717881a46478'}
+  - {seq: 1, filename: KR6k0090_001.yaml, hash: 'sha256:67335880cda21f2b37fc83eaab4f70f4c9f38aa03667ee9d1abc7ce2c8504bcb'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0090_001.markers.yaml, hash: 'sha256:9193050b91350acc9356a9e6d5779e3bc4b402be45567ba1222b1ae0139da552'}
+  - {seq: 0, role: markers, filename: assets/KR6k0090_000.markers.yaml, hash: 'sha256:f2495f5fadf4413bc515b545d69b78db337c7afcfd48065416bad713b221020b'}
+  - {seq: 1, role: markers, filename: assets/KR6k0090_001.markers.yaml, hash: 'sha256:8aed42851e3041cc6a9995ac35107fc483309a7b8aa8b438d378410ccebf87a9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 梵網經菩薩戒本私記卷上
   type: juan
   level: 1
-hash: sha256:78f6231cb9e115893412a62699fe77fa7847ef1fd85cf3156490602b4109db0b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:73a3910e0c4e3e65e0a1b68f924abc79100e369045472f7df1fc9dfd0d7cdd13
