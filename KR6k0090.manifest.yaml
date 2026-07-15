@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0090/v1
 canonical_location: https://kanripo.org/bkk/KR6k0090/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梵網經菩薩戒本私記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0090_000.yaml, hash: 'sha256:e7704142ae246e18082905fecd6a0fb5f8853f1317333e62e911287be2450ac7'}
-  - {seq: 1, filename: KR6k0090_001.yaml, hash: 'sha256:67335880cda21f2b37fc83eaab4f70f4c9f38aa03667ee9d1abc7ce2c8504bcb'}
+  - {seq: 1, filename: KR6k0090_001.yaml, hash: 'sha256:540d8c45f0718a2aef4d0edc1ac52d1096f4cba03fbe30fae2b5998fde576418'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0090_000.markers.yaml, hash: 'sha256:f2495f5fadf4413bc515b545d69b78db337c7afcfd48065416bad713b221020b'}
-  - {seq: 1, role: markers, filename: assets/KR6k0090_001.markers.yaml, hash: 'sha256:8aed42851e3041cc6a9995ac35107fc483309a7b8aa8b438d378410ccebf87a9'}
+  - {seq: 1, role: markers, filename: assets/KR6k0090_001.markers.yaml, hash: 'sha256:694924054eed80ee2396b68a85a5230a5dcd205df1ce12bf929988cbd595196b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 梵網經菩薩戒本私記卷上
   type: juan
   level: 1
-hash: sha256:73a3910e0c4e3e65e0a1b68f924abc79100e369045472f7df1fc9dfd0d7cdd13
+hash: sha256:d7ebefe7dcba62caf007e11ae9da2d91d532dbc715e1f95c73ba399e2705462e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
